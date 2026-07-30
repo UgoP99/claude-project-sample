@@ -1,0 +1,20 @@
+# ADR-0001: <Decision title>
+
+**Status:** Proposed | Accepted | Superseded
+**Date:** <yyyy-mm-dd>
+
+## Context
+
+What problem or choice prompted this decision? What constraints applied?
+
+## Decision
+
+What was decided, stated plainly.
+
+## Alternatives considered
+
+What else was considered, and why it wasn't chosen.
+
+## Consequences
+
+What this makes easier, what it makes harder, what it forecloses.

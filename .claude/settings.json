@@ -1,0 +1,31 @@
+{
+  "_comment": "See .claude/TOKEN_ECONOMY.md for token-usage rules. Broad allow-list to avoid repeated prompts; deny rules below block destructive commands, network calls, and secret-file reads.",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Grep",
+      "Glob",
+      "Bash"
+    ],
+    "deny": [
+      "Bash(rm -rf*)",
+      "Bash(sudo*)",
+      "Bash(git push --force*)",
+      "Bash(curl*)",
+      "Bash(wget*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/*credentials*)",
+      "Read(./.aws/**)",
+      "Read(./.ssh/**)",
+      "Edit(./.claude/settings.json)"
+    ]
+  },
+  "env": {
+    "PROJECT_MODE": "SET_ME_TO_DEV_OR_ANALYSIS"
+  }
+}

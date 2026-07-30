@@ -1,0 +1,42 @@
+# Generated analysis reports (regenerate on demand; don't version-control noise)
+analysis/outputs/*
+!analysis/outputs/.gitkeep
+
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+*credentials*.json
+*serviceaccount*.json
+.npmrc
+.pypirc
+.aws/
+.ssh/
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Claude Code local overrides (machine-specific; may carry local permission grants)
+.claude/settings.local.json
+
+# Logs (can leak secrets/PII)
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies / build (uncomment as relevant to your stack)
+# node_modules/
+# __pycache__/
+# target/
+# bin/
