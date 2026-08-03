@@ -34,3 +34,5 @@ Rules:
   copy-pasted into a Confluence PlantUML macro.
 - No filler, no restating the obvious, no padding to look thorough — every
   sentence should carry information a reader didn't already have.
+- Follow CLAUDE.md's "Writing style" section — write like a knowledgeable
+  colleague, not generic AI output.

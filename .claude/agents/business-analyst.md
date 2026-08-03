@@ -22,3 +22,7 @@ Rules:
 - Use the exact structure in analysis/templates/business-analysis-template.md.
 - Be honest about uncertainty and open questions rather than smoothing them
   over to sound more confident than the underlying analysis supports.
+- Follow CLAUDE.md's "Writing style" section — write like a knowledgeable
+  colleague, not generic AI output. This matters even more here than in
+  the technical report: a stakeholder audience is quicker to tune out
+  boilerplate-sounding text.

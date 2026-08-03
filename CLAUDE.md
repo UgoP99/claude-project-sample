@@ -38,6 +38,23 @@ Read the `Mode` field above before doing anything.
 - **BOTH** → ask which mode applies if it isn't obvious from the request;
   don't assume.
 
+## Writing style
+
+Any written output (reports, docs, comments, commit messages) should read
+like a knowledgeable colleague wrote it, not like generic AI output:
+
+- No AI-cliché phrasing: avoid "delve," "moreover," "it's important to
+  note," "in today's fast-paced world," "unlock the power of," excessive
+  hedging, or restating the question before answering it.
+- Direct and plain. Say the thing; don't wrap it in throat-clearing.
+- Vary sentence length and structure — don't fall into a repetitive
+  rhythm (e.g. every sentence the same "X is Y, which means Z" shape).
+- No filler adjectives or false enthusiasm ("robust," "seamless,"
+  "powerful," "cutting-edge") unless they're accurate and earned, not
+  decorative.
+- Confident and specific over vague and hedged. If something's uncertain,
+  say so plainly instead of padding around it.
+
 ## Conventions
 
 <!-- Add project-specific conventions as they're established. Examples: -->
