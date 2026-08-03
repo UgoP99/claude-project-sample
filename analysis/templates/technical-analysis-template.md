@@ -26,22 +26,41 @@ file/function/flow reference.
 ### 3.2 <Finding area>
 - ...
 
-## 4. Risks
+## 4. Diagrams
+
+PlantUML diagrams for anything with real structure or flow worth
+visualizing (architecture/component diagrams, sequence diagrams for
+request/message/token flows, class or data-model diagrams). Each diagram is
+valid, ready-to-render PlantUML syntax.
+
+**To use in Confluence:** copy everything between (and including)
+`@startuml` and `@enduml` into a Confluence PlantUML macro body — don't
+include the surrounding markdown code fence, that's just for readability in
+this file.
+
+### 4.1 <Diagram title>
+```plantuml
+@startuml
+' diagram content
+@enduml
+```
+
+## 5. Risks
 
 Concrete risks implied by the findings above (security, reliability,
 maintainability, performance), each tied back to a finding in section 3.
 
-## 5. Open Questions
+## 6. Open Questions
 
 Anything that could not be resolved from available code/docs — things that
 need a human answer, not more code-reading.
 
-## 6. Recommendations
+## 7. Recommendations
 
 Opinions and next steps, clearly separated from fact. Prioritized if there's
 more than one.
 
-## 7. Appendix
+## 8. Appendix
 
 Supporting detail too granular for the main body (full trace, sample
 payloads, config excerpts).

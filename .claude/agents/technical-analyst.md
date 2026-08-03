@@ -20,5 +20,17 @@ Rules:
   clearly label anything that's inference rather than confirmed fact.
 - Keep Findings and Recommendations strictly separate sections.
 - Use the exact structure in analysis/templates/technical-analysis-template.md.
+- Produce a PlantUML diagram (section 4) for any finding that's genuinely
+  structural or sequential — component/architecture layout, a
+  request/message/token flow across systems, a class or data model. Skip a
+  diagram if prose alone already conveys it clearly; don't diagram for its
+  own sake.
+- Diagrams must be syntactically valid PlantUML — no invented keywords or
+  syntax. Keep each diagram scoped to one concern (one flow, one
+  subsystem) rather than one sprawling diagram trying to show everything;
+  split into multiple labeled diagrams if the scope is broad.
+- Output each diagram as a fenced ```plantuml code block containing a
+  complete `@startuml` ... `@enduml` pair, exactly as it should be
+  copy-pasted into a Confluence PlantUML macro.
 - No filler, no restating the obvious, no padding to look thorough — every
   sentence should carry information a reader didn't already have.
